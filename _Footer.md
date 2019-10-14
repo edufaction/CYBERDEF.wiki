@@ -1,1 +1,1 @@
-Cyberdef101 2019
+Cyberdef101 2019, ne pas hésitez à faire vos commentaires constructifs et de créer des rubriques si nécessaire.
