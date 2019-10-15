@@ -1,0 +1,13 @@
+Cyberdef101 2019, ne pas hésitez à faire vos commentaires constructifs et de créer des rubriques si nécessaire.
+----
+
+== Contribuer aux notes de cours ==
+
+=== Contribuer directement ===
+
+[[Contrib:Github]]`
+[[Contrib:Overleaf]]
+
+=== Contribuer ici ===
+
+Vous souhaiter faire ajouter des éléments, vous pouvez les ajouter dans [[Contrib:Adds]], le formalisme des pages ajoutées à ce Wiki est Contrib:Adds:VotreAjout.
